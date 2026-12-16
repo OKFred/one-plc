@@ -1,0 +1,10 @@
+[
+  {
+    "id": "example-a",
+    "host": "192.0.2.1",
+    "rack": 0,
+    "slot": 1,
+    "db": 1,
+    "offset": 0
+  }
+]
